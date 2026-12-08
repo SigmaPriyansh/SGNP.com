@@ -1,5 +1,4 @@
-/* --- 1. TRAIL NOTES DROP-DOWN FUNCTION --- */
-// This must sit outside to work with the HTML 'onclick' buttons
+
 function toggleNotes(noteId) {
     const noteBox = document.getElementById(noteId);
     if (noteBox.style.display === "block") {
@@ -10,11 +9,9 @@ function toggleNotes(noteId) {
 }
 
 /* --- 2. WILDLIFE DIRECTORY FILTER SCRIPT --- */
-// Keep your existing filter script exactly as it is below
 document.addEventListener('DOMContentLoaded', () => {
     const searchInput = document.getElementById('searchInput');
     const filterTags = document.querySelectorAll('.filter-tag');
-    // ... the rest of your filter code stays here ...
 });
 
 
@@ -23,8 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const searchInput = document.getElementById('searchInput');
     const filterTags = document.querySelectorAll('.filter-tag');
     const speciesCards = document.querySelectorAll('.species-card');
-
-    // The main filtering engine
+    
     const filterSpecies = () => {
         const searchQuery = searchInput.value.toLowerCase();
         const activeCategory = document.querySelector('.filter-tag.active-tag').getAttribute('data-filter');
@@ -33,11 +29,9 @@ document.addEventListener('DOMContentLoaded', () => {
             const cardName = card.getAttribute('data-name').toLowerCase();
             const cardCategory = card.getAttribute('data-category');
 
-            // Check if card matches the search text AND the selected category
             const matchesSearch = cardName.includes(searchQuery);
             const matchesCategory = activeCategory === 'all' || cardCategory === activeCategory;
 
-            // Instantly show or hide the card
             if (matchesSearch && matchesCategory) {
                 card.style.display = 'block';
             } else {
@@ -52,10 +46,8 @@ document.addEventListener('DOMContentLoaded', () => {
     // 2. Listen for clicks on the filter tags
     filterTags.forEach(tag => {
         tag.addEventListener('click', () => {
-            // Remove 'active-tag' highlight from all buttons
             filterTags.forEach(t => t.classList.remove('active-tag'));
 
-            // Add 'active-tag' highlight to the clicked button
             tag.classList.add('active-tag');
 
             // Run the filter engine again
@@ -110,8 +102,8 @@ async function runTelemetry() {
             report += "> Predators seeking deep shade. Macaques likely clustering near Kanheri cave catchments.<br>";
             report += "> Mugger Crocodiles basking along Vihar Lake banks.<br>";
 
-            zoneMacaque.style.display = 'flex'; // Turn on Macaque Radar
-            zoneCroc.style.display = 'flex';    // Turn on Croc Radar
+            zoneMacaque.style.display = 'flex'; 
+            zoneCroc.style.display = 'flex';  
         }
         // LOGIC C: STANDARD DAYTIME (Morning/Late Afternoon)
         else {
@@ -129,9 +121,7 @@ async function runTelemetry() {
     }
 }
 
-// Run the script when the page loads
 document.addEventListener('DOMContentLoaded', () => {
     runTelemetry();
-    // Update time and data every minute
     setInterval(runTelemetry, 60000);
 });
