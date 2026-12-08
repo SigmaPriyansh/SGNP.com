@@ -1,10 +1,4 @@
 
-/* =========================================
-   WILDSCAPE - RESPONSIVE DESIGN
-   Mobile | Tablet | Laptop | Desktop
-========================================= */
-
-/* Global overflow protection */
 html {
     width: 100%;
     overflow-x: hidden;
@@ -552,9 +546,6 @@ img {
     }
 }
 
-/* =========================================
-   ACCESSIBILITY
-========================================= */
 
 @media (prefers-reduced-motion: reduce) {
 
