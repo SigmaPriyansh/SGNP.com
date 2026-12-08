@@ -1,11 +1,11 @@
-/* Base Dark Theme & Nav (Same as before) */
+
 .dark-theme { background-color: #0a0a0a; color: #ffffff; min-height: 100vh; }
 .explore-nav { background-color: rgba(26, 26, 26, 0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255, 255, 255, 0.1); position: sticky; top: 0; z-index: 100; }
 .nav-links a.active { color: #ffffff; border-bottom: 2px solid #ffffff; padding-bottom: 5px; }
 .white-btn { background-color: #ffffff !important; color: #000000 !important; }
 .white-btn:hover { background-color: #cccccc !important; }
 
-/* New Page Layout */
+
 .habitats-layout-alt {
     padding: 60px 8% 100px 8%;
     max-width: 1500px;
@@ -42,12 +42,11 @@
     margin-bottom: 100px;
 }
 
-/* Reverses the flex direction for every even row */
 .habitat-row.reverse {
     flex-direction: row-reverse;
 }
 
-/* Image Container */
+
 .hab-img-container {
     flex: 1.2;
     height: 450px;
@@ -66,7 +65,7 @@
 }
 
 .hab-img-container:hover .hab-img {
-    transform: scale(1.05); /* Slight cinematic zoom on hover */
+    transform: scale(1.05); 
 }
 
 /* Text Container */
