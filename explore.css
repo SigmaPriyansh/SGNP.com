@@ -1,26 +1,21 @@
-/* Base Dark Theme Overrides */
+
 .dark-theme {
     background-color: #0a0a0a;
-    /* Deepest black/gray */
     color: #ffffff;
     min-height: 100vh;
 }
 
-/* Nav Tweaks for Monochrome */
-/* Nav Tweaks for Monochrome - Frosted Glass Gray */
 .explore-nav {
-    /* A sleek, deep gray with slight transparency */
+
     background-color: rgba(26, 26, 26, 0.85);
 
-    /* The modern frosted glass blur effect */
+
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     /* For Safari compatibility */
 
-    /* A crisp, subtle border to separate it from the page */
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 
-    /* This keeps the nav bar locked to the top when you scroll */
     position: sticky;
     top: 0;
     z-index: 100;
@@ -89,7 +84,6 @@
     width: 100%;
     height: 450px;
     background-color: #1a1a1a;
-    /* Placeholder gray if image doesn't load */
     border-radius: 12px;
     overflow: hidden;
     margin-bottom: 20px;
