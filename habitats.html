@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habitats | Wildscape</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="explore.css"> <!-- Or habitats.css -->
+    <link rel="stylesheet" href="responsive.css"> <!-- Add this last! -->
+    <link rel="stylesheet" href="habitat.css">
+</head>
+
+<body class="dark-theme">
+
+    <!-- Navigation -->
+    <nav class="navbar explore-nav">
+        <div class="logo-container">
+            <h2 style="color: white;">Wildscape.</h2>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore</a></li>
+            <li><a href="habitats.html" class="active">Habitats</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+        <button class="btn-primary white-btn">Know-More</button>
+    </nav>
+
+    <!-- Main Habitats Layout -->
+    <main class="habitats-layout-alt">
+
+        <header class="habitats-header">
+            <h1 class="page-title">THE LIVING ECOSYSTEMS</h1>
+            <p class="page-desc">A dark-mode exploration of the unique natural zones within Sanjay Gandhi National Park.
+            </p>
+        </header>
+
+        <!-- Habitat 01 -->
+        <section class="habitat-row">
+            <div class="hab-img-container">
+                <div class="hab-img" style="background-image: url('IMG/greenforest.jpg');"></div>
+            </div>
+            <div class="hab-text">
+                <span class="hab-number">01</span>
+                <h2 class="hab-title">Deciduous Forest</h2>
+                <p class="hab-desc">The dense woodland home of the park's leopards, deer, and diverse canopy wildlife.
+                    These trees shed their leaves in summer, creating a dramatic, ever-changing landscape.</p>
+                <button class="btn-outline explore-btn" data-habitat="forest">Explore Habitat</button>
+            </div>
+        </section>
+
+        <!-- Habitat 02 (Reversed) -->
+        <section class="habitat-row reverse">
+            <div class="hab-img-container">
+                <div class="hab-img"
+                    style="background-image: url('IMG/wallpapersden.com_waterfall-view-from-cave_2500x1362.jpg');">
+                </div>
+            </div>
+            <div class="hab-text">
+                <span class="hab-number">02</span>
+                <h2 class="hab-title">Rocky Cliffs & Caves</h2>
+                <p class="hab-desc">Home to bats, unique rock flora, and the historic 109 Buddhist cave complex. The
+                    basalt formations create natural water catchments during the monsoon.</p>
+                <button class="btn-outline explore-btn" data-habitat="caves">Explore Habitat</button>
+            </div>
+        </section>
+
+        <!-- Habitat 03 -->
+        <section class="habitat-row">
+            <div class="hab-img-container">
+                <div class="hab-img" style="background-image: url('IMG/hartley-s-crocodile-adventure-22.jpg');"></div>
+            </div>
+            <div class="hab-text">
+                <span class="hab-number">03</span>
+                <h2 class="hab-title">Wetlands & Streams</h2>
+                <p class="hab-desc">A vital habitat for mugger crocodiles, migratory birds, and aquatic life. Tulsi and
+                    Vihar lakes serve as critical water sources for both the forest and Mumbai city.</p>
+                <button class="btn-outline explore-btn" data-habitat="wetlands">Explore Habitat</button>
+            </div>
+        </section>
+
+        <!-- Habitat 04 (Reversed) -->
+        <section class="habitat-row reverse">
+            <div class="hab-img-container">
+                <div class="hab-img" style="background-image: url('IMG/images.jpg');"></div>
+            </div>
+            <div class="hab-text">
+                <span class="hab-number">04</span>
+                <h2 class="hab-title">Scrublands</h2>
+                <p class="hab-desc">Dry, open terrain favored by reptiles, smaller mammals, and nesting birds. These
+                    rugged edges of the park act as a buffer between the deep forest and the urban sprawl.</p>
+                <button class="btn-outline explore-btn" data-habitat="scrublands">Explore Habitat</button>
+            </div>
+        </section>
+        <!-- Full-Screen Habitat Modal -->
+        <div id="habitatModal" class="modal-overlay">
+            <div class="modal-content">
+                <span class="close-modal" onclick="closeModal()">&times;</span>
+                <h2 id="modalTitle" class="modal-title">Habitat Title</h2>
+                <div id="modalBody" class="modal-body">
+                    <!-- Content will be injected here by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="habitats.js"></script>
+</body>
+
+</html>

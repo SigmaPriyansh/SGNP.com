@@ -1,0 +1,569 @@
+
+/* =========================================
+   WILDSCAPE - RESPONSIVE DESIGN
+   Mobile | Tablet | Laptop | Desktop
+========================================= */
+
+/* Global overflow protection */
+html {
+    width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-width: 320px;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* =========================================
+   LARGE DESKTOP (1200px - 1500px)
+========================================= */
+
+@media (max-width: 1500px) {
+
+    .hero-title {
+        font-size: clamp(4rem, 7vw, 6.5rem);
+        letter-spacing: clamp(6px, 1vw, 15px);
+    }
+
+    .hero-text-section {
+        max-width: 60%;
+    }
+
+    .hero-cards-section {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 25px;
+        width: 100%;
+    }
+
+    .card-wrapper {
+        width: 100%;
+    }
+
+    .explore-layout {
+        gap: 30px;
+    }
+}
+
+/* =========================================
+   TABLETS AND SMALL LAPTOPS
+   1024px
+========================================= */
+
+@media (max-width: 1024px) {
+
+    /* Navigation */
+
+    .navbar {
+        padding: 1.5rem 4%;
+    }
+
+    .nav-links {
+        gap: 1.5rem;
+    }
+
+    .nav-links a {
+        font-size: 1rem;
+    }
+
+    /* Hero */
+
+    .hero-content {
+        padding: 40px 5%;
+    }
+
+    .hero-title {
+        font-size: 4.5rem;
+        letter-spacing: 7px;
+    }
+
+    .hero-text-section {
+        max-width: 65%;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+        max-width: 95%;
+    }
+
+    .stat-number {
+        font-size: 2.8rem;
+    }
+
+    /* Habitats */
+
+    .habitats-section {
+        padding: 75px 4%;
+    }
+
+    .hero-cards-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px;
+    }
+
+    .image-card {
+        height: 280px;
+    }
+
+    /* Explore page */
+
+    .explore-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 35px 4%;
+    }
+
+    .explore-title {
+        font-size: 2.5rem;
+    }
+
+    .species-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .heatmap-dashboard {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================
+   TABLETS / LANDSCAPE PHONES
+   768px
+========================================= */
+
+@media (max-width: 768px) {
+
+    /* Navigation */
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+        padding: 20px 4%;
+    }
+
+    .logo-container {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .nav-links a {
+        font-size: 0.95rem;
+    }
+
+    .navbar > .btn-primary {
+        font-size: 0.85rem;
+    }
+
+    /* Hero */
+
+    .hero-container {
+        min-height: 100svh;
+        background-position: 60% center;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 40px;
+        padding: 60px 7%;
+    }
+
+    .hero-text-section {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .hero-title {
+        font-size: clamp(3.5rem, 10vw, 5rem);
+        letter-spacing: 6px;
+        line-height: 1.05;
+    }
+
+    .hero-subtitle {
+        max-width: 100%;
+        font-size: 1rem;
+    }
+
+    .button-group {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        padding: 0.85rem 1.3rem;
+        font-size: 0.9rem;
+    }
+
+    .hero-stats-section {
+        margin-top: 0;
+        text-align: left;
+        border-right: none;
+        border-left: 3px solid #84cc16;
+        padding-right: 0;
+        padding-left: 15px;
+    }
+
+    .stat-number {
+        font-size: 2.5rem;
+    }
+
+    .stat-label {
+        letter-spacing: 2px;
+    }
+
+    /* Habitats */
+
+    .habitats-section {
+        padding: 65px 6%;
+    }
+
+    .section-title {
+        font-size: 2rem;
+        letter-spacing: 3px;
+    }
+
+    .section-desc {
+        font-size: 0.95rem;
+    }
+
+    .hero-cards-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 18px;
+    }
+
+    .image-card {
+        height: 260px;
+    }
+
+    .card-info h3 {
+        font-size: 1.1rem;
+    }
+
+    .card-info p {
+        font-size: 0.85rem;
+    }
+
+    /* Explore page */
+
+    .explore-layout {
+        padding: 30px 5%;
+    }
+
+    .map-container {
+        padding: 15px;
+    }
+
+    .map-image-wrapper {
+        height: 350px;
+    }
+
+    .trail-list {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .directory-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-tags {
+        flex-wrap: wrap;
+    }
+
+    .species-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .heatmap-section {
+        margin-top: 50px;
+    }
+
+    .live-stats {
+        flex-wrap: wrap;
+    }
+}
+
+/* =========================================
+   MOBILE PHONES
+   480px
+========================================= */
+
+@media (max-width: 480px) {
+
+    /* Navigation */
+
+    .navbar {
+        padding: 18px 5%;
+        gap: 15px;
+    }
+
+    .logo-container h2 {
+        font-size: 1.5rem;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 0.85rem;
+    }
+
+    .navbar > .btn-primary {
+        padding: 0.6rem 1rem !important;
+    }
+
+    /* Hero */
+
+    .hero-container {
+        min-height: 100svh;
+        background-position: 58% center;
+    }
+
+    .hero-content {
+        padding: 45px 6%;
+        gap: 35px;
+    }
+
+    .hero-title {
+        font-size: clamp(2.8rem, 13vw, 3.8rem);
+        letter-spacing: 4px;
+        line-height: 1.08;
+    }
+
+    .hero-subtitle {
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin-bottom: 1.7rem;
+    }
+
+    .button-group {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    .button-group button {
+        width: 100%;
+    }
+
+    .hero-stats-section {
+        padding-left: 12px;
+    }
+
+    .stat-number {
+        font-size: 2.3rem;
+    }
+
+    .stat-label {
+        font-size: 0.7rem;
+        letter-spacing: 1.5px;
+    }
+
+    /* Habitats */
+
+    .habitats-section {
+        padding: 55px 6%;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-title {
+        font-size: 1.65rem;
+        letter-spacing: 2px;
+    }
+
+    .section-desc {
+        font-size: 0.9rem;
+        line-height: 1.6;
+    }
+
+    .hero-cards-section {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        margin-bottom: 40px;
+    }
+
+    .card-wrapper {
+        width: 100%;
+        gap: 12px;
+    }
+
+    .image-card {
+        height: 280px;
+    }
+
+    .card-info h3 {
+        font-size: 1.2rem;
+    }
+
+    .card-info p {
+        font-size: 0.9rem;
+        line-height: 1.6;
+    }
+
+    .section-cta {
+        width: 100%;
+    }
+
+    .section-cta a {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Explore page */
+
+    .explore-title {
+        font-size: 2rem;
+    }
+
+    .map-container {
+        padding: 12px;
+    }
+
+    .map-header {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .map-image-wrapper {
+        height: 260px;
+    }
+
+    .trail-list {
+        grid-template-columns: 1fr;
+    }
+
+    .trail-card {
+        gap: 10px;
+    }
+
+    .species-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .species-card {
+        height: 260px;
+    }
+
+    .heatmap-dashboard {
+        padding: 12px;
+    }
+
+    .telemetry-panel {
+        padding: 12px;
+    }
+
+    .live-stats {
+        gap: 8px;
+    }
+
+    .stat-box {
+        min-width: 100px;
+        padding: 10px;
+    }
+
+    .stat-value {
+        font-size: 1.2rem;
+    }
+
+    .tactical-grid {
+        min-height: 280px;
+    }
+
+    /* Modal */
+
+    .modal-content {
+        padding: 35px 20px;
+        width: 94%;
+        max-height: 85svh;
+    }
+
+    .modal-title {
+        font-size: 1.7rem;
+    }
+
+    .close-modal {
+        top: 12px;
+        right: 15px;
+        font-size: 2rem;
+    }
+
+    .filter-tags {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+}
+
+/* =========================================
+   VERY SMALL PHONES
+   360px
+========================================= */
+
+@media (max-width: 360px) {
+
+    .nav-links {
+        gap: 9px;
+    }
+
+    .nav-links a {
+        font-size: 0.78rem;
+    }
+
+    .hero-title {
+        font-size: 2.6rem;
+        letter-spacing: 2px;
+    }
+
+    .section-title {
+        font-size: 1.4rem;
+    }
+
+    .image-card {
+        height: 230px;
+    }
+
+    .stat-number {
+        font-size: 2rem;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        font-size: 0.85rem;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

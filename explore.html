@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore | Wildscape</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="explore.css"> <!-- Or habitats.css -->
+    <link rel="stylesheet" href="responsive.css"> <!-- Add this last! --> <!-- New CSS file for this page -->
+</head>
+
+<body class="dark-theme">
+
+    <!-- Navigation -->
+    <nav class="navbar explore-nav">
+        <div class="logo-container">
+            <!-- Changed logo to white for the monochrome aesthetic -->
+            <h2 style="color: white;">Wildscape.</h2>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html" class="active">Explore</a></li>
+            <li><a href="habitats.html">Habitats</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+        <button class="btn-primary white-btn">Know-More</button>
+    </nav>
+
+    <!-- Main Explore Layout -->
+    <main class="explore-layout">
+
+        <!-- LEFT COLUMN: Map & Trails -->
+        <section class="map-section">
+            <p class="section-subtitle">TRAIL & WILDLIFE EXPLORER</p>
+            <h1 class="explore-title">EXPLORE WILDSCAPE</h1>
+
+            <div class="map-container">
+                <div class="map-header">
+                    <h3>FIND A TRAIL</h3>
+                    <div class="map-arrows">
+                        <span>&lt;</span>
+                        <span>&gt;</span>
+                    </div>
+                </div>
+
+                <!-- Placeholder for your drawn/dark map image -->
+                <div class="map-image-wrapper">
+                    <img src="IMG/Gemini_Generated_Image_77sxkn77sxkn77sx.png" alt="SGNP Map" class="interactive-map">
+                </div>
+                <!-- Trail Cards -->
+                <p class="trail-instruction">Click on interactive points for popular trails:</p>
+
+                <!-- New Section: Google Form Link -->
+                <div class="community-journal">
+                    <h4>COMMUNITY FIELD NOTES</h4>
+                    <p>Help us track the park's biodiversity. Did you visit recently?</p>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSccpEoEm8_0vlxP_xRiiGf1mKNhA9bo9Re91Y4yriPYwf9_hA/viewform?usp=dialog"
+                        target="_blank" class="btn-primary form-btn">Submit Your
+                        Experience</a>
+                </div>
+
+                <!-- Trail Cards with Hidden Summaries -->
+                <div class="trail-list">
+
+                    <!-- Trail 1: Shilonda -->
+                    <div class="trail-card-wrapper">
+                        <div class="trail-card">
+                            <div class="trail-info">
+                                <h4>Shilonda Trail</h4>
+                                <p>Easy • 4km</p>
+                            </div>
+                            <button class="btn-view" onclick="toggleNotes('shilonda-notes')">View</button>
+                        </div>
+
+                        <!-- Hidden Summary Box -->
+                        <div class="trail-notes" id="shilonda-notes">
+                            <div class="note-section my-notes">
+                                <h5>Priyansh's Log:</h5>
+                                <p>I saw several Rhesus Macaques near the stream, and the Teak trees were massive here.
+                                </p>
+                            </div>
+                            <div class="note-section community-notes">
+                                <h5>Community Sightings:</h5>
+                                <p>Visitors recently reported spotting a Kingfisher and footprints of a Spotted Deer.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Trail 2: Kanheri Caves -->
+                    <div class="trail-card-wrapper">
+                        <div class="trail-card">
+                            <div class="trail-info">
+                                <h4>Kanheri Caves Trail</h4>
+                                <p>Moderate • 5km</p>
+                            </div>
+                            <button class="btn-view" onclick="toggleNotes('kanheri-notes')">View</button>
+                        </div>
+
+                        <!-- Hidden Summary Box -->
+                        <div class="trail-notes" id="kanheri-notes">
+                            <div class="note-section my-notes">
+                                <h5>Priyansh's Log:</h5>
+                                <p>The caves are amazing. Lots of monkeys around, and I noticed some Banyan trees
+                                    gripping the basalt rock.</p>
+                            </div>
+                            <div class="note-section community-notes">
+                                <h5>Community Sightings:</h5>
+                                <p>Several users reported seeing Rose-ringed Parakeets flying around the upper cave
+                                    levels.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- RIGHT COLUMN: Wildlife Directory -->
+        <section class="directory-section">
+            <h3 class="directory-title">WILDLIFE DIRECTORY THAT I SAW</h3>
+
+            <!-- Search & Filters -->
+            <!-- Search & Filters -->
+            <div class="directory-controls">
+                <input type="text" id="searchInput" placeholder="Search species..." class="search-bar">
+                <div class="filter-tags" id="filterContainer">
+                    <span class="filter-tag active-tag" data-filter="all">All</span>
+                    <span class="filter-tag" data-filter="mammals">Mammals</span>
+                    <span class="filter-tag" data-filter="birds">Birds</span>
+                    <span class="filter-tag" data-filter="reptiles">Reptiles</span>
+                    <span class="filter-tag" data-filter="insects">Insects</span>
+                    <span class="filter-tag" data-filter="flora">Flora</span>
+                </div>
+            </div>
+
+            <!-- Species Grid -->
+            <div class="species-grid" id="speciesGrid">
+                <!-- Card 1 -->
+                <div class="species-card" data-category="mammals" data-name="leopard"
+                    style="background-image: url('IMG/ai-generated-leopard-high-quality-image-free-photo.jpg');">
+                    <div class="species-overlay">
+                        <span class="species-num">01</span>
+                        <h4 class="species-name">Leopard</h4>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="species-card" data-category="birds" data-name="oriental dwarf kingfisher"
+                    style="background-image: url('IMG/Black-dwarf-kingfisher.jpg');">
+                    <div class="species-overlay">
+                        <span class="species-num">02</span>
+                        <h4 class="species-name">Oriental Dwarf Kingfisher</h4>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="species-card" data-category="mammals" data-name="hanuman langur"
+                    style="background-image: url('IMG/Hanuman-Langur.jpg');">
+                    <div class="species-overlay">
+                        <span class="species-num">03</span>
+                        <h4 class="species-name">Hanuman Langur</h4>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="species-card" data-category="insects" data-name="atlas moth"
+                    style="background-image: url('IMG/moth.jpg');">
+                    <div class="species-overlay">
+                        <span class="species-num">04</span>
+                        <h4 class="species-name">Atlas Moth</h4>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div class="species-card" data-category="flora" data-name="karvi shrub"
+                    style="background-image: url('IMG/pexels-i-sa-aslan-2162740221-39040679.jpg');">
+                    <div class="species-overlay">
+                        <span class="species-num">05</span>
+                        <h4 class="species-name">Karvi Shrub</h4>
+                    </div>
+                </div>
+                <!-- Card 6 -->
+                <div class="species-card" data-category="reptiles" data-name="indian rock python"
+                    style="background-image: url('IMG/python.jpg');">
+                    <div class="species-overlay">
+                        <span class="species-num">06</span>
+                        <h4 class="species-name">Indian Rock Python</h4>
+                    </div>
+                </div>
+                <div class="species-card" data-category="birds" data-name="indian peafowl peacock"
+                    style="background-image: url('IMG/peakcock.jpg');">
+                    <div class="species-overlay">
+                        <span class="species-num">08</span>
+                        <h4 class="species-name">Indian Peafowl</h4>
+                    </div>
+                </div>
+                <div class="species-card" data-category="flora" data-name="banyan tree vad"
+                    style="background-image: url('IMG/banyantree.jpg');">
+                    <div class="species-overlay">
+                        <span class="species-num">10</span>
+                        <h4 class="species-name">Banyan Tree</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <!-- LIVE PREDICTIVE HEATMAP SECTION -->
+    <section class="heatmap-section">
+        <div class="heatmap-header">
+            <h3 class="directory-title">LIVE ECOLOGICAL TELEMETRY</h3>
+            <p>Real-time predictive tracking algorithm based on live Borivali weather and time data.</p>
+        </div>
+
+        <div class="heatmap-dashboard">
+            <!-- Left: Telemetry Readout -->
+            <div class="telemetry-panel">
+                <h4 class="panel-title">CURRENT SGNP CONDITIONS</h4>
+
+                <div class="live-stats">
+                    <div class="stat-box">
+                        <span class="stat-label">LOCAL TIME</span>
+                        <span class="stat-value" id="liveTime">--:--</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-label">TEMPERATURE</span>
+                        <span class="stat-value" id="liveTemp">--°C</span>
+                    </div>
+                </div>
+
+                <div class="prediction-log">
+                    <h4 class="panel-title">PREDICTED MOVEMENT</h4>
+                    <div id="aiReadout" class="readout-text">
+                        > INITIATING SATELLITE LINK...
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Tactical Map -->
+            <div class="tactical-map-container">
+                <!-- You can use a dark map image here, or just a dark CSS box for now -->
+                <div class="tactical-grid">
+
+                    <!-- Radar Pulses (Hidden by default, activated by JS) -->
+                    <div class="radar-pulse leopard-zone" id="zoneLeopard">
+                        <span class="pulse-ring"></span>
+                        <span class="pulse-label">LEOPARD ACTIVITY</span>
+                    </div>
+
+                    <div class="radar-pulse macaque-zone" id="zoneMacaque">
+                        <span class="pulse-ring"></span>
+                        <span class="pulse-label">MACAQUE CLUSTER</span>
+                    </div>
+
+                    <div class="radar-pulse croc-zone" id="zoneCroc">
+                        <span class="pulse-ring"></span>
+                        <span class="pulse-label">MUGGER CROCODILE</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>

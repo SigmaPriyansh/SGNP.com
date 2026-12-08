@@ -1,0 +1,410 @@
+/* Base Dark Theme Overrides */
+.dark-theme {
+    background-color: #0a0a0a;
+    /* Deepest black/gray */
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* Nav Tweaks for Monochrome */
+/* Nav Tweaks for Monochrome - Frosted Glass Gray */
+.explore-nav {
+    /* A sleek, deep gray with slight transparency */
+    background-color: rgba(26, 26, 26, 0.85);
+
+    /* The modern frosted glass blur effect */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    /* For Safari compatibility */
+
+    /* A crisp, subtle border to separate it from the page */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+    /* This keeps the nav bar locked to the top when you scroll */
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-links a.active {
+    color: #ffffff;
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 5px;
+}
+
+.white-btn {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+}
+
+.white-btn:hover {
+    background-color: #cccccc !important;
+}
+
+/* Grid Layout for the Page */
+.explore-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    padding: 40px 5%;
+}
+
+/* --- LEFT COLUMN: MAP SECTION --- */
+.section-subtitle {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.5);
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.explore-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3rem;
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+.map-container {
+    background-color: #121212;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 20px;
+}
+
+.map-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.map-header h3 {
+    font-size: 1.1rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.map-image-wrapper {
+    width: 100%;
+    height: 450px;
+    background-color: #1a1a1a;
+    /* Placeholder gray if image doesn't load */
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.interactive-map {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.7;
+    /* Keeps the map moody and dark */
+}
+
+.trail-instruction {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 15px;
+}
+
+.trail-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.trail-card {
+    background-color: #1a1a1a;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.trail-info h4 {
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.trail-info p {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.btn-view {
+    background-color: transparent;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 5px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-view:hover {
+    background-color: white;
+    color: black;
+}
+
+/* --- RIGHT COLUMN: DIRECTORY SECTION --- */
+.directory-title {
+    font-size: 1.1rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+}
+
+.directory-controls {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+    align-items: center;
+}
+
+.search-bar {
+    background-color: #121212;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    flex-grow: 1;
+}
+
+.filter-tags {
+    display: flex;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.filter-tags span {
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.filter-tags span:hover,
+.active-tag {
+    color: white;
+}
+
+.species-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.species-card {
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.species-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+.species-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 40px 15px 15px 15px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+}
+
+.species-num {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 1.5rem;
+    color: rgba(255, 255, 255, 0.7);
+    display: block;
+    margin-bottom: 2px;
+}
+
+.species-name {
+    font-size: 0.95rem;
+    font-weight: 400;
+}
+
+/* --- LIVE HEATMAP DASHBOARD --- */
+.heatmap-section {
+    margin-top: 80px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 40px;
+}
+
+.heatmap-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.heatmap-dashboard {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 20px;
+    background-color: #0d0d0d;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.telemetry-panel {
+    background-color: #151515;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px dashed rgba(255, 255, 255, 0.2);
+}
+
+.panel-title {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.5);
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 5px;
+}
+
+.live-stats {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.stat-box {
+    background-color: #000;
+    padding: 15px;
+    border-radius: 6px;
+    flex: 1;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.stat-label {
+    display: block;
+    font-size: 0.7rem;
+    color: #888;
+    margin-bottom: 5px;
+}
+
+.stat-value {
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    color: #00ffcc;
+    /* High-tech cyan */
+}
+
+.prediction-log {
+    background-color: #000;
+    padding: 15px;
+    border-radius: 6px;
+    min-height: 150px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.readout-text {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.9rem;
+    color: #e5e7eb;
+    line-height: 1.5;
+}
+
+/* Tactical Map Area */
+.tactical-map-container {
+    background-color: #050505;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+    /* Optional: Add a real map image background here later */
+    background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+.tactical-grid {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    position: relative;
+}
+
+/* Radar Pulses */
+.radar-pulse {
+    position: absolute;
+    display: none;
+    /* Hidden until activated */
+    align-items: center;
+    gap: 10px;
+}
+
+.pulse-ring {
+    width: 15px;
+    height: 15px;
+    background-color: red;
+    border-radius: 50%;
+    box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7);
+    animation: pulsing 1.5s infinite cubic-bezier(0.66, 0, 0, 1);
+}
+
+.pulse-label {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.75rem;
+    color: white;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 2px 6px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Positions on the grid */
+.leopard-zone {
+    top: 70%;
+    left: 20%;
+}
+
+.leopard-zone .pulse-ring {
+    background-color: #ff3333;
+    box-shadow: 0 0 0 0 rgba(255, 51, 51, 0.7);
+}
+
+.macaque-zone {
+    top: 30%;
+    left: 60%;
+}
+
+.macaque-zone .pulse-ring {
+    background-color: #ffcc00;
+    box-shadow: 0 0 0 0 rgba(255, 204, 0, 0.7);
+}
+
+.croc-zone {
+    top: 50%;
+    left: 40%;
+}
+
+.croc-zone .pulse-ring {
+    background-color: #00ccff;
+    box-shadow: 0 0 0 0 rgba(0, 204, 255, 0.7);
+}
+
+@keyframes pulsing {
+    to {
+        box-shadow: 0 0 0 20px rgba(255, 0, 0, 0);
+    }
+}
+
+@media (max-width: 900px) {
+    .heatmap-dashboard {
+        grid-template-columns: 1fr;
+    }
+}
